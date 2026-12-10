@@ -13,7 +13,7 @@ jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
     env:
-      AZURE_WEBAPP_NAME: REPLACE_WITH_YOUR_AZURE_WEB_APP_NAME
+      AZURE_WEBAPP_NAME: arhum-portfolio-web
 
     steps:
       - name: Check out source code
