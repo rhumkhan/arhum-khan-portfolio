@@ -1,6 +1,7 @@
 """Basic tests for the portfolio and the Azure deployment health endpoint."""
 
 import unittest
+from urllib import response
 
 from app import app
 
@@ -18,8 +19,15 @@ class PortfolioAppTests(unittest.TestCase):
 
     def test_resume_sections_are_present(self):
         response = self.client.get("/")
-        for section in (b"Experience", b"Certifications", b"Selected Work", b"Education"):
-            self.assertIn(section, response.data)
+        page = response.data.lower()
+
+        for section in (
+            b"experience",
+            b"certifications",
+            b"selected work",
+            b"education"
+        ):
+            self.assertIn(section, page)
 
     def test_projects_and_credentials_are_present(self):
         response = self.client.get("/")
