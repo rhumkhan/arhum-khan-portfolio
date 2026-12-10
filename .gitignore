@@ -1,0 +1,20 @@
+# Python bytecode and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Test and editor files
+.coverage
+.pytest_cache/
+.vscode/
+.idea/
+
+# Azure credentials or exported deployment profiles
+azure-credentials*.json
+*.publishsettings
+
+# OS files
+.DS_Store
+Thumbs.db
